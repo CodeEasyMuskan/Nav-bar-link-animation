@@ -1,0 +1,36 @@
+body{
+  margin:0;
+  font-family:system-ui, Arial;
+}
+
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  background:#111;
+  padding:12px 0;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  font-weight:500;
+  transition:.3s;
+}
+
+nav a.active{
+  color:#7cffff;
+  font-size:18px;
+}
+
+section{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:32px;
+  color:white;
+}
